@@ -1,45 +1,11 @@
 {
   "events": [
     {
-      "id": "ev1",
+      "id": "nauryz",
       "annual": {
-        "month": 6,
-        "day": 15
-      },
-      "time": "19:00",
-      "durationHours": 2,
-      "image": "https://images.unsplash.com/photo-1503095396549-807759245b35?w=800",
-      "lat": 50.2776,
-      "lng": 57.2076,
-      "price": {
-        "kk": "Тегін",
-        "ru": "Бесплатно",
-        "en": "Free"
-      },
-      "title": {
-        "kk": "Ұлттық музыка кеші",
-        "ru": "Вечер национальной музыки",
-        "en": "National Music Evening"
-      },
-      "place": {
-        "kk": "Драма театры",
-        "ru": "Драмтеатр",
-        "en": "Drama Theatre"
-      },
-      "desc": {
-        "kk": "Дәстүрлі қазақ аспаптарында орындалатын концерт: домбыра, қобыз және ұлттық ән-күй. Отбасымен баруға өте қолайлы.",
-        "ru": "Концерт на традиционных казахских инструментах: домбра, кобыз и народные мелодии. Отлично подходит для семейного посещения.",
-        "en": "A concert on traditional Kazakh instruments: dombra, kobyz and folk melodies. Great for a family visit."
-      }
-    },
-    {
-      "id": "ev2",
-      "annual": {
-        "month": 6,
+        "month": 3,
         "day": 22
       },
-      "time": "11:00",
-      "durationHours": 6,
       "image": "https://images.unsplash.com/photo-1519331379826-f10be5486c6f?w=800",
       "lat": 50.2811,
       "lng": 57.1989,
@@ -48,30 +14,28 @@
         "ru": "Бесплатно",
         "en": "Free"
       },
-      "title": {
-        "kk": "Қала күні фестивалі",
-        "ru": "Фестиваль ко Дню города",
-        "en": "City Day Festival"
-      },
       "place": {
         "kk": "Орталық саябақ",
         "ru": "Центральный парк",
         "en": "Central Park"
       },
+      "title": {
+        "kk": "Наурыз мейрамы",
+        "ru": "Наурыз мейрамы",
+        "en": "Nauryz Meyramy"
+      },
       "desc": {
-        "kk": "Қала күніне арналған ашық аспан астындағы фестиваль: концерттер, шеберлік сыныптары, ұлттық тағамдар жәрмеңкесі және балаларға арналған аймақ.",
-        "ru": "Фестиваль под открытым небом ко Дню города: концерты, мастер-классы, ярмарка национальной кухни и детская зона.",
-        "en": "An open-air City Day festival: concerts, workshops, a national cuisine fair and a kids zone."
+        "kk": "Көктем мен жаңару мейрамы: киіз үйлер, ұлттық тағамдар, ойындар мен концерт. Толық бағдарлама мен уақыты мерекеге жақын жарияланады.",
+        "ru": "Праздник весны и обновления: юрты, национальные блюда, игры и концерт. Полная программа и время объявляются ближе к празднику.",
+        "en": "The festival of spring and renewal: yurts, national food, games and a concert. The full programme and times are announced closer to the date."
       }
     },
     {
-      "id": "ev3",
+      "id": "city-day",
       "annual": {
-        "month": 7,
-        "day": 6
+        "month": 5,
+        "day": 28
       },
-      "time": "20:00",
-      "durationHours": 3,
       "image": "https://images.unsplash.com/photo-1519677100203-a0e668c92439?w=800",
       "lat": 50.2835,
       "lng": 57.167,
@@ -80,20 +44,140 @@
         "ru": "Бесплатно",
         "en": "Free"
       },
+      "place": {
+        "kk": "Тәуелсіздік алаңы",
+        "ru": "Площадь Независимости",
+        "en": "Independence Square"
+      },
       "title": {
-        "kk": "Астана күні концерті",
-        "ru": "Концерт ко Дню столицы",
-        "en": "Capital Day Concert"
+        "kk": "Ақтөбе қаласының күні",
+        "ru": "День города Актобе",
+        "en": "Aktobe City Day"
+      },
+      "desc": {
+        "kk": "Қаланың туған күні: мерекелік шаралар, көрмелер, спорттық жарыстар және концерт. Толық бағдарлама мен уақыты мерекеге жақын жарияланады.",
+        "ru": "День рождения города: праздничные мероприятия, выставки, спортивные состязания и концерт. Полная программа и время объявляются ближе к празднику.",
+        "en": "The city's birthday: festivities, exhibitions, sports contests and a concert. The full programme and times are announced closer to the date."
+      }
+    },
+    {
+      "id": "capital-day",
+      "annual": {
+        "month": 7,
+        "day": 6
+      },
+      "image": "https://images.unsplash.com/photo-1519677100203-a0e668c92439?w=800",
+      "lat": 50.2835,
+      "lng": 57.167,
+      "price": {
+        "kk": "Тегін",
+        "ru": "Бесплатно",
+        "en": "Free"
       },
       "place": {
         "kk": "Тәуелсіздік алаңы",
         "ru": "Площадь Независимости",
         "en": "Independence Square"
       },
+      "title": {
+        "kk": "Астана күні",
+        "ru": "День столицы",
+        "en": "Capital City Day"
+      },
       "desc": {
-        "kk": "Астана күніне арналған ауқымды концерт пен мерекелік отшашу. Қазақстанның танымал әртістері қатысады.",
-        "ru": "Большой концерт ко Дню столицы и праздничный салют. Выступают известные артисты Казахстана.",
-        "en": "A large Capital Day concert with festive fireworks featuring famous Kazakhstani artists."
+        "kk": "Астана күніне арналған мерекелік шаралар мен концерт. Толық бағдарлама мен уақыты мерекеге жақын жарияланады.",
+        "ru": "Праздничные мероприятия и концерт ко Дню столицы. Полная программа и время объявляются ближе к празднику.",
+        "en": "Celebrations and a concert marking Capital City Day. The full programme and times are announced closer to the date."
+      }
+    },
+    {
+      "id": "constitution-day",
+      "annual": {
+        "month": 8,
+        "day": 30
+      },
+      "image": "https://images.unsplash.com/photo-1519677100203-a0e668c92439?w=800",
+      "lat": 50.2835,
+      "lng": 57.167,
+      "price": {
+        "kk": "Тегін",
+        "ru": "Бесплатно",
+        "en": "Free"
+      },
+      "place": {
+        "kk": "Тәуелсіздік алаңы",
+        "ru": "Площадь Независимости",
+        "en": "Independence Square"
+      },
+      "title": {
+        "kk": "Қазақстан Республикасының Конституция күні",
+        "ru": "День Конституции РК",
+        "en": "Constitution Day of Kazakhstan"
+      },
+      "desc": {
+        "kk": "Мемлекеттік мереке: қалалық мерекелік іс-шаралар мен концерт. Толық бағдарлама мен уақыты мерекеге жақын жарияланады.",
+        "ru": "Государственный праздник: городские праздничные мероприятия и концерт. Полная программа и время объявляются ближе к празднику.",
+        "en": "A national holiday marked with city celebrations and a concert. The full programme and times are announced closer to the date."
+      }
+    },
+    {
+      "id": "republic-day",
+      "annual": {
+        "month": 10,
+        "day": 25
+      },
+      "image": "https://images.unsplash.com/photo-1519677100203-a0e668c92439?w=800",
+      "lat": 50.2835,
+      "lng": 57.167,
+      "price": {
+        "kk": "Тегін",
+        "ru": "Бесплатно",
+        "en": "Free"
+      },
+      "place": {
+        "kk": "Тәуелсіздік алаңы",
+        "ru": "Площадь Независимости",
+        "en": "Independence Square"
+      },
+      "title": {
+        "kk": "Республика күні",
+        "ru": "День Республики",
+        "en": "Republic Day"
+      },
+      "desc": {
+        "kk": "Мемлекеттік мереке: қалалық іс-шаралар мен мерекелік бағдарлама. Толық бағдарлама мен уақыты мерекеге жақын жарияланады.",
+        "ru": "Государственный праздник: городские мероприятия и праздничная программа. Полная программа и время объявляются ближе к празднику.",
+        "en": "A national holiday with city events and a festive programme. The full programme and times are announced closer to the date."
+      }
+    },
+    {
+      "id": "independence-day",
+      "annual": {
+        "month": 12,
+        "day": 16
+      },
+      "image": "https://images.unsplash.com/photo-1503095396549-807759245b35?w=800",
+      "lat": 50.2835,
+      "lng": 57.167,
+      "price": {
+        "kk": "Тегін",
+        "ru": "Бесплатно",
+        "en": "Free"
+      },
+      "place": {
+        "kk": "Тәуелсіздік алаңы",
+        "ru": "Площадь Независимости",
+        "en": "Independence Square"
+      },
+      "title": {
+        "kk": "Тәуелсіздік күні",
+        "ru": "День Независимости РК",
+        "en": "Independence Day of Kazakhstan"
+      },
+      "desc": {
+        "kk": "Ел тәуелсіздігіне арналған мерекелік концерт пен қалалық іс-шаралар. Толық бағдарлама мен уақыты мерекеге жақын жарияланады.",
+        "ru": "Праздничный концерт и городские мероприятия ко Дню Независимости. Полная программа и время объявляются ближе к празднику.",
+        "en": "A festive concert and city events marking Independence Day. The full programme and times are announced closer to the date."
       }
     }
   ],

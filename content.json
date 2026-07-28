@@ -1,0 +1,147 @@
+{
+  "events": [
+    {
+      "id": "ev1",
+      "annual": {
+        "month": 6,
+        "day": 15
+      },
+      "time": "19:00",
+      "durationHours": 2,
+      "image": "https://images.unsplash.com/photo-1503095396549-807759245b35?w=800",
+      "lat": 50.2776,
+      "lng": 57.2076,
+      "price": {
+        "kk": "Тегін",
+        "ru": "Бесплатно",
+        "en": "Free"
+      },
+      "title": {
+        "kk": "Ұлттық музыка кеші",
+        "ru": "Вечер национальной музыки",
+        "en": "National Music Evening"
+      },
+      "place": {
+        "kk": "Драма театры",
+        "ru": "Драмтеатр",
+        "en": "Drama Theatre"
+      },
+      "desc": {
+        "kk": "Дәстүрлі қазақ аспаптарында орындалатын концерт: домбыра, қобыз және ұлттық ән-күй. Отбасымен баруға өте қолайлы.",
+        "ru": "Концерт на традиционных казахских инструментах: домбра, кобыз и народные мелодии. Отлично подходит для семейного посещения.",
+        "en": "A concert on traditional Kazakh instruments: dombra, kobyz and folk melodies. Great for a family visit."
+      }
+    },
+    {
+      "id": "ev2",
+      "annual": {
+        "month": 6,
+        "day": 22
+      },
+      "time": "11:00",
+      "durationHours": 6,
+      "image": "https://images.unsplash.com/photo-1519331379826-f10be5486c6f?w=800",
+      "lat": 50.2811,
+      "lng": 57.1989,
+      "price": {
+        "kk": "Тегін",
+        "ru": "Бесплатно",
+        "en": "Free"
+      },
+      "title": {
+        "kk": "Қала күні фестивалі",
+        "ru": "Фестиваль ко Дню города",
+        "en": "City Day Festival"
+      },
+      "place": {
+        "kk": "Орталық саябақ",
+        "ru": "Центральный парк",
+        "en": "Central Park"
+      },
+      "desc": {
+        "kk": "Қала күніне арналған ашық аспан астындағы фестиваль: концерттер, шеберлік сыныптары, ұлттық тағамдар жәрмеңкесі және балаларға арналған аймақ.",
+        "ru": "Фестиваль под открытым небом ко Дню города: концерты, мастер-классы, ярмарка национальной кухни и детская зона.",
+        "en": "An open-air City Day festival: concerts, workshops, a national cuisine fair and a kids zone."
+      }
+    },
+    {
+      "id": "ev3",
+      "annual": {
+        "month": 7,
+        "day": 6
+      },
+      "time": "20:00",
+      "durationHours": 3,
+      "image": "https://images.unsplash.com/photo-1519677100203-a0e668c92439?w=800",
+      "lat": 50.2835,
+      "lng": 57.167,
+      "price": {
+        "kk": "Тегін",
+        "ru": "Бесплатно",
+        "en": "Free"
+      },
+      "title": {
+        "kk": "Астана күні концерті",
+        "ru": "Концерт ко Дню столицы",
+        "en": "Capital Day Concert"
+      },
+      "place": {
+        "kk": "Тәуелсіздік алаңы",
+        "ru": "Площадь Независимости",
+        "en": "Independence Square"
+      },
+      "desc": {
+        "kk": "Астана күніне арналған ауқымды концерт пен мерекелік отшашу. Қазақстанның танымал әртістері қатысады.",
+        "ru": "Большой концерт ко Дню столицы и праздничный салют. Выступают известные артисты Казахстана.",
+        "en": "A large Capital Day concert with festive fireworks featuring famous Kazakhstani artists."
+      }
+    }
+  ],
+  "news": [
+    {
+      "id": "n1",
+      "date": "2026-06-05",
+      "image": "https://images.unsplash.com/photo-1519331379826-f10be5486c6f?w=800",
+      "title": {
+        "kk": "Орталық саябақ жаңартудан кейін ашылды",
+        "ru": "Центральный парк открылся после реконструкции",
+        "en": "Central Park reopened after renovation"
+      },
+      "summary": {
+        "kk": "Қала орталығындағы саябақта жаңа серуен жолдары, фонтандар және балалар алаңы салынды.",
+        "ru": "В парке появились новые прогулочные дорожки, фонтаны и детская площадка.",
+        "en": "The park now features new walking paths, fountains and a playground."
+      }
+    },
+    {
+      "id": "n2",
+      "date": "2026-06-02",
+      "image": "https://images.unsplash.com/photo-1564769662533-4f00a87b4056?w=800",
+      "title": {
+        "kk": "Ақтөбеге туристер ағыны 20%-ға өсті",
+        "ru": "Турпоток в Актобе вырос на 20%",
+        "en": "Tourist flow to Aktobe grew by 20%"
+      },
+      "summary": {
+        "kk": "Биылғы жылдың басынан бері қалаға келген туристер саны айтарлықтай артты.",
+        "ru": "С начала года количество приезжающих в город туристов заметно выросло.",
+        "en": "Since the start of the year, the number of tourists visiting the city has risen noticeably."
+      }
+    },
+    {
+      "id": "n3",
+      "date": "2026-05-28",
+      "image": "https://images.unsplash.com/photo-1519677100203-a0e668c92439?w=800",
+      "title": {
+        "kk": "Жаңа туристік ақпарат орталығы ашылды",
+        "ru": "Открылся новый туристический инфоцентр",
+        "en": "A new tourist information center opened"
+      },
+      "summary": {
+        "kk": "Тәуелсіздік алаңында туристерге арналған ақпарат орталығы жұмысын бастады.",
+        "ru": "На площади Независимости начал работу информационный центр для туристов.",
+        "en": "A tourist information center has opened on Independence Square."
+      }
+    }
+  ]
+}

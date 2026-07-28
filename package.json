@@ -1,0 +1,16 @@
+{
+  "name": "smart-tourism-aktobe-proxy",
+  "version": "1.0.0",
+  "description": "Backend proxy: keeps OpenModel and Google Places keys off the mobile client",
+  "main": "server.js",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

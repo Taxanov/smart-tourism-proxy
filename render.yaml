@@ -1,0 +1,22 @@
+# Blueprint для Render (https://render.com) — бесплатный тариф.
+#
+# Как использовать:
+#   1. Запушить репозиторий на GitHub.
+#   2. Render → New → Blueprint → выбрать репозиторий.
+#   3. Render найдёт этот файл и создаст сервис.
+#   4. В разделе Environment вставить значения ключей
+#      (они помечены sync:false, поэтому Render спросит их сам
+#      и НЕ будет хранить в репозитории).
+services:
+  - type: web
+    name: smart-tourism-aktobe-proxy
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: OPENMODEL_KEY
+        sync: false
+      - key: GOOGLE_PLACES_KEY
+        sync: false

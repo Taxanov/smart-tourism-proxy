@@ -99,48 +99,33 @@
   ],
   "news": [
     {
-      "id": "n1",
-      "date": "2026-06-05",
+      "id": "n-para-ttt-2026",
+      "date": "2026-07-28",
+      "image": "https://images.unsplash.com/photo-1577223625816-7546f13df25d?w=800",
+      "title": {
+        "kk": "Ақтөбе пара үстел теннисінен халықаралық турнир қабылдады",
+        "ru": "Актобе принял международный турнир по пара настольному теннису",
+        "en": "Aktobe hosted an international para table tennis tournament"
+      },
+      "summary": {
+        "kk": "25–28 шілдеде қалада ITTF World Para Future Aktobe 2026 өтті — 23 елден шамамен 200 спортшы қатысты.",
+        "ru": "С 25 по 28 июля в городе прошёл турнир ITTF World Para Future Aktobe 2026 — около 200 спортсменов из 23 стран.",
+        "en": "From 25 to 28 July the city hosted ITTF World Para Future Aktobe 2026 with about 200 athletes from 23 countries."
+      }
+    },
+    {
+      "id": "n-public-spaces-2026",
+      "date": "2026-06-14",
       "image": "https://images.unsplash.com/photo-1519331379826-f10be5486c6f?w=800",
       "title": {
-        "kk": "Орталық саябақ жаңартудан кейін ашылды",
-        "ru": "Центральный парк открылся после реконструкции",
-        "en": "Central Park reopened after renovation"
+        "kk": "Қалада қоғамдық кеңістіктер көбейді",
+        "ru": "В городе стало больше общественных пространств",
+        "en": "The city has more public spaces"
       },
       "summary": {
-        "kk": "Қала орталығындағы саябақта жаңа серуен жолдары, фонтандар және балалар алаңы салынды.",
-        "ru": "В парке появились новые прогулочные дорожки, фонтаны и детская площадка.",
-        "en": "The park now features new walking paths, fountains and a playground."
-      }
-    },
-    {
-      "id": "n2",
-      "date": "2026-06-02",
-      "image": "https://images.unsplash.com/photo-1564769662533-4f00a87b4056?w=800",
-      "title": {
-        "kk": "Ақтөбеге туристер ағыны 20%-ға өсті",
-        "ru": "Турпоток в Актобе вырос на 20%",
-        "en": "Tourist flow to Aktobe grew by 20%"
-      },
-      "summary": {
-        "kk": "Биылғы жылдың басынан бері қалаға келген туристер саны айтарлықтай артты.",
-        "ru": "С начала года количество приезжающих в город туристов заметно выросло.",
-        "en": "Since the start of the year, the number of tourists visiting the city has risen noticeably."
-      }
-    },
-    {
-      "id": "n3",
-      "date": "2026-05-28",
-      "image": "https://images.unsplash.com/photo-1519677100203-a0e668c92439?w=800",
-      "title": {
-        "kk": "Жаңа туристік ақпарат орталығы ашылды",
-        "ru": "Открылся новый туристический инфоцентр",
-        "en": "A new tourist information center opened"
-      },
-      "summary": {
-        "kk": "Тәуелсіздік алаңында туристерге арналған ақпарат орталығы жұмысын бастады.",
-        "ru": "На площади Независимости начал работу информационный центр для туристов.",
-        "en": "A tourist information center has opened on Independence Square."
+        "kk": "Жаңа саябақтар мен скверлер ашылды, оның ішінде қаладағы алғашқы кәсіби скейт-парк.",
+        "ru": "Открылись новые парки и скверы, включая первый в городе профессиональный скейт-парк.",
+        "en": "New parks and squares have opened, including the first professional skate park in the city."
       }
     }
   ]

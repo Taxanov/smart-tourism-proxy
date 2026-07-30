@@ -260,6 +260,17 @@ app.get('/privacy', (_req, res) => {
   });
 });
 
+// Страница поддержки: App Store Connect требует Support URL
+// обязательным полем. Отдаём отсюда, чтобы не заводить сайт.
+app.get('/support', (_req, res) => {
+  res.sendFile(path.join(__dirname, 'support.html'), (err) => {
+    if (err) {
+      console.error('[support]', err.message);
+      if (!res.headersSent) res.status(500).send('support page unavailable');
+    }
+  });
+});
+
 app.get('/health', (_req, res) =>
   res.json({ ok: true, ai: Boolean(OPENMODEL_KEY), places: Boolean(GOOGLE_PLACES_KEY) })
 );

@@ -38,7 +38,7 @@ const PLACES_BASE = 'https://places.googleapis.com/v1';
 
 // Модель и потолок токенов задаёт сервер, а не клиент —
 // иначе прокси превращается в бесплатный LLM для кого угодно.
-const MODEL = 'deepseek-v4-flash';
+const MODEL = 'deepseek-v4.1-flash';
 const MAX_TOKENS_CAP = 1024;
 
 // ── Лимит запросов по IP ─────────────────────────────────────────
@@ -115,7 +115,7 @@ app.post('/ai', aiLimit, async (req, res) => {
       body: JSON.stringify({
         model: MODEL,
         max_tokens: Math.min(Number(max_tokens) || 512, MAX_TOKENS_CAP),
-        // deepseek-v4-flash — reasoning-модель: без этого она тратит
+        // deepseek-v4.1-flash — reasoning-модель: без этого она тратит
         // весь бюджет токенов на блоки thinking и возвращает пустой
         // текст. Приложению нужен только готовый ответ.
         thinking: { type: 'disabled' },
